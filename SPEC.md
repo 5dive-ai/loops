@@ -251,12 +251,11 @@ byte-identical across them, so no execution model leaks into the portable file.
 
 ---
 
-## 5. Discovery (auto-indexing)
+## 5. Discovery
 
-The directory is **not** hand-curated. Any public repo that (a) carries the GitHub topic
-`agenticloops` and (b) contains a valid `LOOP.md` is discoverable. A crawler walks the
-GitHub search API on a schedule, validates each match against this spec, and rebuilds the
-index. Publishing a loop = pushing a conforming repo and tagging it. That's it.
+Publishing a loop = pushing a public repo with a valid `LOOP.md`. Add the GitHub topic
+`agenticloops` so people can find it on GitHub. The directory is a curated list; it does
+not add new repos automatically.
 
 The ranking metric is **proof, not popularity**: a loop that emits verifiable, co-signed
 run receipts outranks one that just has stars. (More in the registry docs.)
