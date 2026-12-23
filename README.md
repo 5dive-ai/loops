@@ -2,7 +2,7 @@
 
 The open standard and registry behind **[agenticloops.dev](https://agenticloops.dev?utm_source=github&utm_medium=referral&utm_campaign=loops-readme)**.
 
-An **agentic loop** is an installable, recurring AI agent defined in a single file: a trigger, a set of skills, and a prompt. It runs on a schedule and completes a whole job on any agent harness.
+An **agentic loop** is an installable, recurring agent defined in a single file: a trigger, a set of skills, and a prompt. It runs on a schedule and completes a whole job on any agent harness.
 
 ## What's here
 - **[`SPEC.md`](./SPEC.md)** — the `LOOP.md` standard (v0.1). Harness-agnostic, model-agnostic. One file defines a loop.
